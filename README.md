@@ -14,7 +14,8 @@ Bu proje, PHP ve Bootstrap kullanarak geliştirilmiş basit bir kurs listeleme u
 * **HTML5 & CSS3:** Sayfa yapısı ve özel stiller.
 
 ## 📸 Ekran Görüntüsü
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/33265a75-0a06-4cc5-a003-efb552267f44" />
+<img width="1915" height="975" alt="image" src="https://github.com/user-attachments/assets/0a3a9a50-8ce3-4321-a624-b06256374cf7" />
+
 
 
 ## 📂 Kurulum
